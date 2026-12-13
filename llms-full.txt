@@ -1,0 +1,75 @@
+# Zinzira
+
+> Zinzira is text-to-CAD software. Describe a product or show a picture, and its AI designs every part, checks the fit and motion, and gives you STEP files, drawings and print files.
+
+## Products it built
+
+Each was made from what is quoted.
+
+- **Excavator**: "A hydraulic excavator with a rotating upper body, boom, stick, bucket, hydraulic cylinders and crawler tracks.". 125 parts, 42 versions, 39 joints run in the motion study.
+- **Professional drone**: "A professional quadcopter drone with folding arms, a gimbal camera and a swappable battery.". 34 parts, 15 versions, 20 joints run in the motion study.
+- **1903 Wright Flyer**: Given only a link to the Wright brothers' published plans. (https://www.wright-brothers.org/Information_Desk/Help_with_Homework/Wright_Plans/Wright_Plans.htm). 28 parts, 31 versions.
+- **Toy drone**: "a small toy drone. colorful vibe". 21 parts, 7 versions, 4 joints run in the motion study.
+- **Jewelry box**: "A jewelry box with a hinged lid, a sliding drawer under it and a glued-on handle.". 8 parts, 6 versions, 3 joints run in the motion study.
+
+## How it works
+
+- **Describe it**: Write a sentence. Add a photo, a sketch or parts you already own if you have them.
+- **Zinzira builds it**: It writes the CAD, checks that the parts fit and move, and fixes what doesn't.
+- **Download it**: STEP for your CAD tool. STL and 3MF for your printer.
+
+## The AI it runs on
+
+- **Claude**: Your Claude subscription, through Claude Code.
+- **ChatGPT**: Your ChatGPT subscription, through Codex.
+
+## Features
+
+- **Solid CAD**: Parts and assemblies in STEP, not a mesh.
+- **Motion study**: Every hinge, slide and gear runs through its full travel in a physics engine.
+- **Your parts**: Add the 3D file of a motor or board you own. The design is built around it.
+- **Print ready**: Each part as STL and 3MF, laid out and sliced for your printer.
+
+Stress, heat, airflow and water studies run from the materials and loads you set.
+
+## Drawings
+
+A drawing sheet for every part: views, dimensions, holes, threads and a title block, saved as DXF, PDF, SVG. The excavator has 205 sheets.
+
+## CAD editor
+
+A full CAD editor is built in: Sketch, Extrude, Revolve, Sweep, Loft, Fillet, Helix, Pattern, Mirror, Mates. Change what Zinzira made, or start from a blank sketch.
+
+## Pricing
+
+- **Free**: $0. 3 designs.
+- **Maker**: $19 a month. Unlimited designs.
+- **Pro**: $79 a month. AI usage included. Coming soon.
+
+Free and Maker run on your Claude or ChatGPT subscription.
+
+## Questions
+
+### What is Zinzira?
+
+A CAD app with an AI designer. Describe a product in plain words or show a picture, and it designs every part as a solid CAD assembly, checks that the parts fit and move, and gives you STEP files, drawings and files for 3D printing. It runs on Windows, macOS and Linux.
+
+### Is it text to CAD?
+
+Yes, and it goes past single parts. From one sentence it designs the whole product: the parts, how they join, the screws and the moving joints, as one assembly you can open in any CAD tool.
+
+### Do I need to know CAD?
+
+No. Describe it in plain words or show a picture. If you do know CAD, change the model in the built-in editor or open the STEP in your own tool.
+
+### What files do I get?
+
+STEP for every part and the assembly, GLB for the web, drawing sheets as PDF, SVG or DXF, and STL and 3MF for printing.
+
+### Which AI does it use?
+
+The one you already pay for: your Claude subscription through Claude Code, or your ChatGPT subscription through Codex.
+
+### Can it use parts I already own?
+
+Yes. Add the part's 3D file and the design is built around its exact shape.

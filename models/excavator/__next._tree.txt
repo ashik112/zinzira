@@ -1,0 +1,9 @@
+:HL["/zinzira/_next/static/chunks/38s5b3x378rp1.css","style"]
+:HL["/zinzira/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zinzira/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zinzira/icon.png","image"]
+:HL["/zinzira/models/excavator.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"excavator","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"models","h":131168,"c":"$Q2"}]]
+0:{"b":"S8fSRAmCcD5niXd3TbF2g","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

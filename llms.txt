@@ -1,0 +1,21 @@
+# Zinzira
+
+> Zinzira is text-to-CAD software. Describe a product or show a picture, and its AI designs every part, checks the fit and motion, and gives you STEP files, drawings and print files.
+
+Runs as a desktop app on Windows, macOS and Linux.
+
+## Pages
+
+- [Home](https://ashik112.github.io/zinzira/): what it does, products it built, how it works, pricing and questions.
+- [Full text](https://ashik112.github.io/zinzira/llms-full.txt): the whole site as Markdown.
+- [Excavator](https://ashik112.github.io/zinzira/models/excavator): a CAD model Zinzira designed, 125 parts.
+- [Professional drone](https://ashik112.github.io/zinzira/models/professional-drone): a CAD model Zinzira designed, 34 parts.
+- [1903 Wright Flyer](https://ashik112.github.io/zinzira/models/wright-flyer): a CAD model Zinzira designed, 28 parts.
+- [Toy drone](https://ashik112.github.io/zinzira/models/toy-drone): a CAD model Zinzira designed, 21 parts.
+- [Jewelry box](https://ashik112.github.io/zinzira/models/jewelry-box): a CAD model Zinzira designed, 8 parts.
+
+## Download
+
+- [macOS](https://github.com/ashik112/zinzira/releases/latest)
+- [Windows]({"message":"Not Found","documentation_url":"https://docs.github.com/rest/releases/releases#get-the-latest-release","status":"404"})
+- [Linux](https://github.com/ashik112/zinzira/releases/latest)
