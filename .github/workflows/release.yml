@@ -1,0 +1,52 @@
+# Makes a Zinzira release from what the source repository's release workflow sends: the Windows installer in pieces
+# on the branch upload/<version>. Joins them, checks the sha256, makes the release, then deletes the branch.
+# Written in the source repository (distribution/release.yml) and copied here with each release.
+name: Publish release
+
+on:
+  push:
+    branches: ['upload/v*']
+
+concurrency:
+  group: publish-release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Join and check the installer
+        run: |
+          set -eu
+          version=${GITHUB_REF_NAME#upload/}
+          printf '%s\n' "$version" | grep -qE '^v[0-9]+\.[0-9]+\.[0-9]+$'
+          echo "VERSION=$version" >>"$GITHUB_ENV"
+          file="Zinzira-${version#v}-win-x64.exe"
+          mkdir -p "$RUNNER_TEMP/out"
+          cat "$file".part-* >"$RUNNER_TEMP/out/$file"
+          # Only the expected filename is given to sha256sum, never one read from the checksum file.
+          expected=$(awk 'NR == 1 {print $1}' "$file.sha256")
+          printf '%s\n' "$expected" | grep -qE '^[0-9a-f]{64}$'
+          [ "$expected" = "$(sha256sum "$RUNNER_TEMP/out/$file" | awk '{print $1}')" ]
+          cp "$file.sha256" notes.md "$RUNNER_TEMP/out/"
+
+      - name: Make the release
+        run: |
+          set -eu
+          file="Zinzira-${VERSION#v}-win-x64.exe"
+          cd "$RUNNER_TEMP/out"
+          if ! gh release view "$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$VERSION" --repo "$GITHUB_REPOSITORY" --target main --title "Zinzira $VERSION" \
+              --notes-file notes.md --latest
+          fi
+          gh release upload "$VERSION" --repo "$GITHUB_REPOSITORY" --clobber "$file" "$file.sha256"
+
+      - name: Delete the upload branch
+        run: git push origin --delete "$GITHUB_REF_NAME"
